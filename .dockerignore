@@ -1,0 +1,16 @@
+node_modules
+.next
+.git
+.env
+.env.local
+.env.production
+.DS_Store
+*.log
+.next
+out
+dist
+coverage
+.vercel
+.vscode
+.idea
+
